@@ -65,13 +65,12 @@ After completing this module, I learned:
 ## Folder Structure
 
 Week2-Searching-Sorting/
-│
-├── LinearSearch.c
-├── BinarySearch.c
-├── BubbleSort.c
-├── InsertionSort.c
-├── SelectionSort.c
-└── README.md
+1.LinearSearch.c
+2.BinarySearch.c
+3.BubbleSort.c
+4.InsertionSort.c
+5.SelectionSort.c
+6.README.md
 
 
 ---
